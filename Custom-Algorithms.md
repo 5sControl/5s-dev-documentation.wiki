@@ -65,5 +65,8 @@ Stop of the Algorithm:
 
 ## 2. Create a Docker image of your Algorithm
 
+[See official Docker manual on creating Docker images](https://docs.docker.com/build/building/packaging/)
+
+
 ## 3. Plug in your Algorithm to 5controlS platform using UI
 [See User Documentation](https://github.com/5sControl/5s-user-documentation/wiki/5.-Configuration#51---add-an-algorithm)
