@@ -1,3 +1,5 @@
+**If you want to use 5controlS platform with your Custom Algorithm, you should complete the following steps:**
+
 ## 1. Create a Custom Algorithm
 
 When creating your Custom Algorithm for 5S platform you have to make sure your Algorithm takes as input data in the following form:
@@ -56,3 +58,12 @@ The output of your Algorithm have to be data in the following form:
 Stop of the Algorithm:
 
 ```
+{
+  "pid": 1
+}
+```
+
+## 2. Create a Docker image of your Algorithm
+
+## 3. Plug in your Algorithm to 5controlS platform using UI
+[See User Documentation](https://github.com/5sControl/5s-user-documentation/wiki/5.-Configuration#51---add-an-algorithm)
